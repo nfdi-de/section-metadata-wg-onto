@@ -30,7 +30,13 @@ domain-agnostic:
 - [Charles Tapley Hoyt](https://orcid.org/0000-0003-4423-4370) (NFDI4Chem; RWTH
   Aachen University; [@cthoyt](https://github.com/cthoyt))
 - [Damien Goutte-Gattat](https://orcid.org/0000-0002-6095-8718) (NFDI4BIOIMAGE;
-  German BioImaging e.V.)
+  German BioImaging e.V.; [@gouttegd](https://github.com/gouttegd))
+
+Charlie created [`sssom-pydantic`](https://github.com/cthoyt/sssom-pydantic),
+Damien created [`sssom-java`](https://github.com/gouttegd/sssom-java), and
+together with Nico Matentzoglu (external to NFDI), they are responsible for the
+SSSOM Specification and co-maintain
+[`sssom-py`](https://github.com/mapping-commons/sssom-py).
 
 ### Caveats
 
