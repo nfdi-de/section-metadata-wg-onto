@@ -15,6 +15,12 @@ meet the specific needs of the NFDI community. The ultimate goal is to produce a
 set of guidelines that provide clear instructions and best practices for NFDI
 members on how to implement these standards and leverage the resulting mappings.
 
+## Mapping Standards
+
+- [Simple Standard for Sharing Ontology Mappings (SSSOM)](sssom.md), the
+  recommended standard for entity mappings (i.e., between classes, named
+  individuals, concepts, predicates)
+
 ## Tools
 
 - [Semantic Mapping Assembler and Reasoner (SeMRA)](tools/semra)
