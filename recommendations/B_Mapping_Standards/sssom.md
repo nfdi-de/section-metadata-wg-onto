@@ -21,7 +21,7 @@ is domain-agnostic:
 - [A Simple Standard for Ontological Mappings 2023: Updates on data model, collaborations and tooling](https://zenodo.org/record/8202395)
   (paper and presentation at the Ontology Matching Workshop 2023)
 - [A community framework for documenting, sharing, and reusing FAIR mapping specifications](https://arxiv.org/abs/2612.01680)
-  (pre-print, submitted to _Scientific Data_)
+  (pre-print, submitted to _Scientific Data_, co-authored by Section Meta WG Onto)
 
 ### Key contacts in NFDI
 
