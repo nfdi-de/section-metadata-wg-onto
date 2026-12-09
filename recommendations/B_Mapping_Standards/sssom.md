@@ -10,7 +10,8 @@ is domain-agnostic:
 - [Specification](https://mapping-commons.github.io/sssom/spec-intro/)
 - [Training Material](https://mapping-commons.github.io/sssom/training/)
 - [Community Use Cases](https://github.com/mapping-commons/sssom/discussions/318)
-- [SSSOM videos on YouTube](https://youtube.com/)
+- [SSSOM videos on YouTube](https://www.youtube.com/results?search_query=sssom)
+- [Discussion on WG Onto Issue Tracker](https://github.com/nfdi-de/section-metadata-wg-onto/issues/11)
 
 ### Publications
 
