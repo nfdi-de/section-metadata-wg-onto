@@ -17,7 +17,7 @@ members on how to implement these standards and leverage the resulting mappings.
 
 ## Mapping Standards
 
-- [Simple Standard for Sharing Ontology Mappings (SSSOM)](sssom.md), the
+- [Simple Standard for Sharing Ontology Mappings (SSSOM)](standards/sssom), the
   recommended standard for entity mappings (i.e., between classes, named
   individuals, concepts, predicates)
 

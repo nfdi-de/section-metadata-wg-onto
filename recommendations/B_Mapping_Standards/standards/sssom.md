@@ -1,4 +1,8 @@
-## Simple Standard for Sharing Ontology Mappings (SSSOM)
+---
+layout: page
+title: Simple Standard for Sharing Ontology Mappings (SSSOM)
+permalink: /objective/B/standards/sssom
+---
 
 The Simple Standard for Sharing Ontology Mappings (SSSOM) is the recommended
 format for entity mappings (e.g., between classes, named individuals, concepts,
